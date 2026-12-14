@@ -1,0 +1,6 @@
+{
+  "name": "KuadraLab — Belajar Interaktif Fungsi Kuadrat Kelas X",
+  "description": "Aplikasi pembelajaran interaktif matematika kelas 10 tentang fungsi kuadrat dengan grafik dinamis, simulasi, latihan soal berskor, studi kasus HOTS, dan refleksi pembelajaran.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
